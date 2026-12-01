@@ -5,7 +5,7 @@
 - Instructor: Najam us Sahar
 - Program: BS Cybersecurity, 1st semester
  ## Goals:
-- Learn more knowledge for greater use
-- Have to be strong to protect weak
+- Learn more knowledge for greater use.
+- Have to be strong to protect weak.
   
 
